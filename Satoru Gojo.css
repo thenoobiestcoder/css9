@@ -1,0 +1,68 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+ 
+body {font-family: "Playfair Display", serif;}
+ 
+.topbar {font-family: "Playfair Display", serif;}
+ 
+.navbar {font-family: "Playfair Display", serif;}
+
+@media screen and (min-width: 601px) { 
+body {
+background: url('https://aniyuki.com/wp-content/uploads/2023/09/aniyuki-gojo-satoru-gif-24.gif') center center fixed;
+background-size: 100%;
+color: #HEX; } }
+
+::-webkit-scrollbar {
+width: 7px;
+height: 7px; }
+::-webkit-scrollbar-track {
+background: #HEX;#ffffff00}
+::-webkit-scrollbar-thumb {
+background: #HEX;#ffffff00 } 
+:root {
+scrollbar-color: #101010 #101010 !important;
+scrollbar-width: auto;}
+
+h1 {
+color: #HEX !important;
+font-size: 64px;
+text-align: center !important;}
+
+h2 {
+color: #HEX !important;
+font-size: 24px;}
+
+h3 {
+color: #HEX !important;
+font-size: 18px;}
+ 
+a:link,
+a:visited {
+color: #HEX !important;
+background: none !important; }
+.container.main {
+background: #HEX;#ffffff00;
+border: none;
+box-shadow: none;
+border-radius: 5px; }
+.col-md-9 {
+background: #HEX;#ffffff00 } 
+div#commentBox {
+background: #HEX;#ffffff00 !important;
+border: none !important;
+border-radius: 0px !important;
+color: #HEX !important;}
+	
+.comment {     
+background: #HEX;#ffffff !important;
+border: none !important;
+border-bottom: none !important;
+border-radius: 0px !important;
+color: #HEX;#ffffff !important;
+text-align: center !important;}
+.text-muted { 
+color: #HEX !important; }
+div.container.main>div:nth-child(1)>nav>div.navbar-header>a>img {
+display: none;}
+div.container.main>div:nth-child(1)>nav>div.navbar-header>a::after {
+content: url('https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Jujutsu_Kaisen_logo_in_Japan.png/960px-Jujutsu_Kaisen_logo_in_Japan.png'); }
